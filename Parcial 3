@@ -1,0 +1,11 @@
+Ejercicio 1
+def cuenta_pares(lista):
+    contador = 0
+    for n in lista:
+        if n % 2 == 0:
+            contador += 1
+    return contador
+
+print(cuenta_pares([1,2,3,4,5,6]))
+
+#La funcion nos pideque cuente los pares, pero en la linea 5 anteriormente tenia un solo "=", significa: asignacion. por ende lo qye hice fue modificar y poner dos iguales seguidos para que compare "=="
