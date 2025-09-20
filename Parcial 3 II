@@ -1,0 +1,12 @@
+class Rectangulo:
+    def _init_(self, base, altura):
+        self.base = base
+        self.altura = altura
+    
+    def area(self):
+        return self.base * self.altura
+
+r = Rectangulo(2, 4)
+print(r.area())   # Salida: 8
+
+# Esta mal declarada la variable en la columna 7, lo unico que hice fue agregar self. antes de la base y la altura y problema resuelto.
